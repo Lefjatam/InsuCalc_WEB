@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* InsuCalc Design System - Medical/Health App Theme */
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 210 20% 98%;
+    --foreground: 210 20% 10%;
+
+    /* Card styling */
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 10%;
+
+    /* Popover styling */
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 10%;
+
+    /* Primary - Medical teal/blue */
+    --primary: 195 85% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 195 85% 55%;
+    --primary-dark: 195 85% 35%;
+
+    /* Secondary - Soft green */
+    --secondary: 142 60% 92%;
+    --secondary-foreground: 142 60% 25%;
+    --secondary-bright: 142 60% 45%;
+
+    /* Muted styling */
+    --muted: 210 20% 95%;
+    --muted-foreground: 210 15% 45%;
+
+    /* Accent - Amber for warnings */
+    --accent: 45 90% 60%;
+    --accent-foreground: 45 90% 15%;
+    --accent-light: 45 90% 70%;
+
+    /* Destructive - Medical red */
+    --destructive: 350 85% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 210 20% 88%;
+    --input: 210 20% 95%;
+    --ring: 195 85% 45%;
+
+    /* Success green */
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 70% 95%;
+
+    /* Warning orange */
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 35 90% 95%;
+
+    /* Radius */
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode version of medical theme */
+    --background: 210 20% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 20% 10%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 20% 10%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 195 85% 55%;
+    --primary-foreground: 210 20% 8%;
+    --primary-light: 195 85% 65%;
+    --primary-dark: 195 85% 45%;
+
+    --secondary: 210 20% 15%;
+    --secondary-foreground: 142 60% 70%;
+    --secondary-bright: 142 60% 55%;
+
+    --muted: 210 20% 15%;
+    --muted-foreground: 210 15% 60%;
+
+    --accent: 45 90% 65%;
+    --accent-foreground: 45 90% 10%;
+    --accent-light: 45 90% 75%;
+
+    --destructive: 350 85% 60%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 15%;
+    --ring: 195 85% 55%;
+
+    --success: 142 70% 50%;
+    --success-foreground: 210 20% 95%;
+    --success-light: 142 70% 10%;
+
+    --warning: 35 90% 60%;
+    --warning-foreground: 210 20% 95%;
+    --warning-light: 35 90% 10%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
